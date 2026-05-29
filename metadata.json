@@ -1,0 +1,6 @@
+{
+  "name": "Lintrix Logistics",
+  "description": "High-converting corporate website for Lintrix Logistics, featuring shipper and carrier portals, tracking, and instant quotes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
